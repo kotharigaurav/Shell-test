@@ -9,7 +9,7 @@
 # Usage:
 #   Please provide your github token and rest api to the script as input
 #
-# Gaurav
+# Gaurav K
 ################################
 
 if [ ${#@} -lt 2 ]; then
